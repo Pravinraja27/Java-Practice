@@ -8,6 +8,8 @@ public class Substring {
 		System.out.println(str1.substring(3));
 		System.out.println(str1.substring(0,7));
 		System.out.println(str1.indexOf("c"));
+		String result=str1.substring(0,7);
+		System.out.println("The result String : "+result);
 	}
 
 }

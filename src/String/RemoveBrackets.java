@@ -12,6 +12,5 @@ public class RemoveBrackets {
         String result=str.replaceAll("[()\\[\\]{}]", "");
         System.out.println("String after removing brackets: " + result);
 
-        sc.close();
     }
 }
