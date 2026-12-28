@@ -29,5 +29,6 @@ public class Sample {
      myCar.startEngine();
      myCar.stopEngine();
      System.out.println("Another car color : "+anothercar.color);
+     anothercar.startEngine();
  }
 }
