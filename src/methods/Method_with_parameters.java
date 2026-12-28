@@ -1,6 +1,6 @@
 package methods;
 import java.util.*;
-public class Method {
+public class Method_with_parameters {
 	static Scanner sc=new Scanner(System.in);
 	static int sum(int a,int b) {
 		return a+b;
@@ -12,6 +12,7 @@ public class Method {
 		System.out.print("Enter Value B : ");
 		int b=sc.nextInt();
 		System.out.println("The sum of A and B : "+sum(a,b));
+		System.out.println("The sum of 10 and 3 : "+sum(10,3));
 	}
 
 }
