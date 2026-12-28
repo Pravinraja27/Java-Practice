@@ -14,7 +14,6 @@ public class Object_identity {
 		s1.name="Pravin";
 		s2.id=102;
 		s2.name="Kevin";
-		
 
 	}
 

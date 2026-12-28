@@ -32,3 +32,24 @@ public class Sample {
      anothercar.startEngine();
  }
 }
+
+/*class Car{
+String colour="Black";
+int speed=0;
+void accelerate() {
+speed=speed+20;
+
+void brake() {
+speed=0;
+
+void display() {
+System.out.println(:Colour:"+colour);
+System.out.print1n("Speed:"+speed);
+
+}
+
+}
+
+}
+
+}*/
