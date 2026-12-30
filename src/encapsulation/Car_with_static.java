@@ -17,6 +17,7 @@ public class Car_with_static {
 		Cars c1=new Cars();
 		c1.getdata("BMW", "Class 5");
 		
+		
 
 	}
 
