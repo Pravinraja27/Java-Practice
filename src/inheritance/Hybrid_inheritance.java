@@ -28,6 +28,7 @@ public class Hybrid_inheritance {
 	public static void main(String[] args) {
 		CatHy c1=new CatHy();
 		PuppyHy p1=new PuppyHy();
+		
 
 	}
 
