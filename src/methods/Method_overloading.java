@@ -19,6 +19,13 @@ public class Method_overloading {
 			return c;
 		}
 	}
+	static double largest_of_two(double a,double b) {
+		if(a>b) {
+			return a;
+		}else {
+			return b;
+		}
+	}
 
 	public static void main(String[] args) {
 		System.out.println(largest_of_two(10,20));
